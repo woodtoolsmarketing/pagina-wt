@@ -3,6 +3,20 @@
 Herramienta para cargar/actualizar el **stock** de los productos de Tienda Nube a
 partir de una planilla, y **publicar** automáticamente los que queden con stock > 0.
 
+> ## ⚠️ POLÍTICA: solo STOCK, nunca PRECIO
+> Este sistema **solo** toca **stock** y **visibilidad**. **Nunca** el precio.
+> Los precios se cargan **a mano desde el panel de Tienda Nube**, variante por
+> variante — **jamás** por import masivo de CSV (así se metieron precios mal,
+> ÷10 / ÷100, en noviembre de 2026).
+>
+> - El único CSV válido para stock es **`tiendanube-productos.csv`** (columna *Precio* **vacía**).
+> - Los archivos **`*.NO-IMPORTAR.txt`** tienen precios inventados: **no se importan nunca**.
+> - El candado de código (`solo-stock.js` + `solo_stock.py`) **bloquea** cualquier escritura
+>   de precio por la API (corré `node solo-stock.js` y `python solo_stock.py` para verlo).
+> - **Pero el candado NO puede frenar un import manual desde el panel.** Si importás un CSV,
+>   que **nunca** lleve la columna *Precio* con datos (ni dejes que Tienda Nube la interprete
+>   como "poner en 0").
+
 ## Cómo se usa (flujo recomendado)
 
 1. **`1-generar-plantilla.cmd`** → crea `stock-plantilla.xlsx` con TODOS los productos

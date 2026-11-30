@@ -14,7 +14,10 @@ const path = require('path');
 const https = require('https');
 
 const TIENDA = 'tiendadewoodtoolssrl.mitiendanube.com';
-const CSV = path.join(__dirname, 'tiendanube-productos-con-precios.csv');
+// Solo se usa 'Identificador de URL' (los precios se cosechan en vivo de la tienda).
+// Apunta al CSV SIN precios a proposito: ningun CSV con columna Precio debe quedar
+// como fuente reutilizable (ver tiendanube/solo-stock.js, politica solo-stock).
+const CSV = path.join(__dirname, 'tiendanube-productos.csv');
 const SALIDA = path.join(__dirname, 'variantes-tienda.json');
 const CONCURRENCIA = 6;
 

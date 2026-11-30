@@ -24,7 +24,9 @@ const path = require('path');
 // apuntar a una copia (por ejemplo el directorio de prueba) y dejar el sitio intacto.
 const _argRaiz = (process.argv.find(a => a.startsWith('--raiz=')) || '').slice(7);
 const RAIZ = _argRaiz ? path.resolve(_argRaiz) : path.join(__dirname, '..');
-const CSV = path.join(__dirname, 'tiendanube-productos-con-precios.csv');
+// Solo se usan 'Identificador de URL' y 'Valor de propiedad 1' (no el precio).
+// Apunta al CSV SIN precios a proposito (politica solo-stock, ver tiendanube/solo-stock.js).
+const CSV = path.join(__dirname, 'tiendanube-productos.csv');
 // Indice codigo de medida -> variante exacta, generado por cosechar-variantes.js.
 // Sin el, cada tarjeta de medida caia en el producto-familia con la primera
 // medida seleccionada; con el, cae en la suya y con su precio.

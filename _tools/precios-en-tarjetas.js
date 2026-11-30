@@ -28,6 +28,19 @@ const IDX = path.join(__dirname, 'variantes-tienda.json');
 const ESCRIBIR = process.argv.includes('--escribir');
 const QUITAR = process.argv.includes('--quitar');
 
+// Candado de seguridad (2026-11-30): publicar precios en el sitio real a un
+// solo comando era un footgun (los precios de variantes-tienda.json son
+// INVENTADOS, ver encabezado). Para ESCRIBIR precios hay que pasar un --raiz
+// explicito (asi el armado de Prueba2 sigue andando con su --raiz=Prueba2/, y
+// nunca se pisa woodtools.com.ar sin querer). El modo --quitar (limpiar precios)
+// y el simulacro siguen libres.
+if (ESCRIBIR && !_argRaiz) {
+	console.error('precios-en-tarjetas.js: para --escribir precios hay que pasar un --raiz=RUTA explicito.');
+	console.error('Sin --raiz apuntaria al sitio real (woodtools.com.ar) con precios INVENTADOS. Abortado.');
+	console.error('Politica: el sistema solo toca stock; los precios se cargan a mano. Ver tiendanube/solo-stock.js.');
+	process.exit(1);
+}
+
 const LISTADOS = [
 	'ruta-productos/HTML/productos.html',
 	'ruta-productos/HTML/Sierras.html',

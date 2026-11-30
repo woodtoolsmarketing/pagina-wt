@@ -32,6 +32,9 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+// Candado: este script SOLO puede escribir stock (ver solo-stock.js). Si el
+// módulo falta, preferimos que se caiga antes de escribir (fail-closed).
+const { revisarCuerpoStockOnly } = require('./solo-stock');
 
 const APLICAR = process.argv.includes('--aplicar');
 const DIR = __dirname;
@@ -71,6 +74,7 @@ const HEADERS = {
 
 // Llamada a la API de la tienda con reintentos ante 429 (limite de tasa) y red.
 async function api(method, url, body) {
+  revisarCuerpoStockOnly(method, url, body); // candado solo-stock: tira si no es stock/visibilidad
   for (let intento = 1; intento <= 6; intento++) {
     let res;
     try {

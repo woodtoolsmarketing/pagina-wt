@@ -43,6 +43,10 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+// Este script es SOLO LECTURA de la tienda (solo GET). Igual enruta cada llamada
+// por el candado: si algun dia se le agrega una escritura, DEBE pasar por aca
+// y el candado la bloqueara salvo que sea stock/visibilidad. Ver solo-stock.js.
+const { revisarCuerpoStockOnly } = require('./solo-stock');
 
 const AQUI = __dirname;
 const RAIZ = path.join(AQUI, '..', '..');
@@ -131,6 +135,7 @@ async function traerProductos(cfg) {
   // null = la API dijo 404 en una pagina > 1: no hay mas paginas
   async function get(url, page) {
     for (let intento = 1; intento <= 6; intento++) {
+      revisarCuerpoStockOnly('GET', url); // invariante: toda llamada a la tienda pasa por el candado
       let res;
       try { res = await fetch(url, { headers: HEADERS }); }
       catch (e) { if (intento === 6) throw e; await dormir(1500 * intento); continue; }

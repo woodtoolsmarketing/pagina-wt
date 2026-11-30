@@ -26,6 +26,8 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+// Candado: este script SOLO puede cambiar visibilidad/stock (ver solo-stock.js).
+const { revisarCuerpoStockOnly } = require('./solo-stock');
 
 const APLICAR = process.argv.includes('--aplicar');
 const CFG_PATH = path.join(__dirname, 'api-config.json');
@@ -53,6 +55,7 @@ const dormir = ms => new Promise(r => setTimeout(r, ms));
 
 // Llamada con reintentos ante 429 (límite de tasa) y errores de red.
 async function api(method, url, body) {
+  revisarCuerpoStockOnly(method, url, body); // candado solo-stock: tira si no es stock/visibilidad
   for (let intento = 1; intento <= 6; intento++) {
     let res;
     try {

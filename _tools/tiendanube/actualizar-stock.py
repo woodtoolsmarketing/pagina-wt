@@ -66,7 +66,14 @@ def a_entero(v):
         return None
     return max(0, n)
 
+# ---------- CANDADO "solo stock" (fail-closed) ----------
+# La spec vive en solo_stock.py (la MISMA que solo-stock.js, con autotest de
+# paridad sobre solo-stock.fixtures.json). Toda escritura a la tienda pasa por
+# aca; si no es exactamente stock/visibilidad, levanta RuntimeError y NO escribe.
+from solo_stock import revisar_cuerpo_stock_only
+
 def api(method, path, body=None):
+    revisar_cuerpo_stock_only(method, path, body)  # candado solo-stock (fail-closed)
     for intento in range(6):
         try:
             r = SESSION.request(method, BASE + path, data=(json.dumps(body) if body is not None else None), timeout=30)
