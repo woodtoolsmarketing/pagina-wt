@@ -17,7 +17,7 @@
     <title>Sierras Circulares - WoodTools S.R.L.</title>
     <link rel="stylesheet" href="../../styles.css?v=29">
     <link rel="stylesheet" href="../CSS/styles.css?v=29">
-    <link rel="stylesheet" href="../CSS/lista-productos.css?v=21">
+    <link rel="stylesheet" href="../CSS/lista-productos.css?v=22">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../../responsive.css?v=13">
     <link rel="canonical" href="https://www.woodtools.com.ar/ruta-productos/HTML/Sierras.html">
@@ -85,22 +85,28 @@
                 <button type="button" class="filtros-toggle" aria-expanded="false">Filtrar</button>
             
             <div class="filter-group">
-                <h3>Categoría</h3>
+                <h3>¿Qué material corta?</h3>
                 <ul>
-                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="aluminio">Sierras Aluminio/Plásticos</a></li>
-                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="madera">Sierras Madera/Universales</a></li>
+                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="madera">Madera / Universales</a></li>
                     <li>
-                        <a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="melamina">Sierras Melamina</a>
-                        <!-- Submenú que se despliega al elegir "Sierras Melamina" -->
+                        <a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="melamina">Melamina / Aglomerado</a>
+                        <!-- Submenú que se despliega al elegir "Melamina" -->
                         <ul id="submenu-melamina" class="submenu-moldura" style="display: none;">
                             <li><a href="#" class="filter-btn" data-filter-type="subcat" data-filter-value="positivo">Requiere incisor</a></li>
                             <li><a href="#" class="filter-btn" data-filter-type="subcat" data-filter-value="negativo">No requiere incisor</a></li>
                         </ul>
                     </li>
-                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="multiple">Sierras Múltiples</a></li>
-                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="seccionadora">Sierras Seccionadora</a></li>
-                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="incisor">Incisores</a></li>
-                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="triturador">Discos Trituradores</a></li>
+                    <li><a href="#" class="filter-btn" data-filter-type="categoria" data-filter-value="aluminio">Aluminio y Plásticos</a></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h3>Tipo de sierra</h3>
+                <ul>
+                    <li><a href="#" class="filter-btn" data-filter-type="tipo" data-filter-value="multiple">Múltiples</a></li>
+                    <li><a href="#" class="filter-btn" data-filter-type="tipo" data-filter-value="seccionadora">Seccionadora</a></li>
+                    <li><a href="#" class="filter-btn" data-filter-type="tipo" data-filter-value="incisor">Incisores</a></li>
+                    <li><a href="#" class="filter-btn" data-filter-type="tipo" data-filter-value="triturador">Trituradores</a></li>
                     <li><a href="#" class="filter-btn" id="btn-limpiar" style="color: #5f5f5e; font-weight: bold; margin-top: 10px; display: inline-block;">Limpiar Filtros</a></li>
                 </ul>
             </div>
@@ -135,7 +141,7 @@
             </div>
             <div class="products-grid" id="contenedor-productos">
 
-                <a href="SC/SC_Franzoi.html" class="product-card" data-categoria="multiple" data-marca="franzoi">
+                <a href="SC/SC_Franzoi.html" class="product-card" data-tipo="multiple" data-marca="franzoi">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/Sierra con racadores Franzoi/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Franzoi.jpeg'" alt="SC Franzoi"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Franzoi</div>
@@ -143,7 +149,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/SCC_Franzoi.html" class="product-card" data-categoria="incisor" data-marca="franzoi">
+                <a href="SC/SCC_Franzoi.html" class="product-card" data-tipo="incisor" data-marca="franzoi">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/Incisor Santi/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Franzoi.jpeg'" alt="SCC Franzoi"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Incisores Franzoi</div>
@@ -344,7 +350,7 @@
                     </div>
                 </a>
 
-                <a href="SC/LCL3M02312.html" class="product-card" data-categoria="multiple" data-marca="freud">
+                <a href="SC/LCL3M02312.html" class="product-card" data-tipo="multiple" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LCL 3M0321/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LCL3M02312"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Freud plateada</div>
@@ -377,7 +383,7 @@
                     </div>
                 </a>
 
-                <a href="SC/LM01.html" class="product-card" data-categoria="multiple" data-marca="freud">
+                <a href="SC/LM01.html" class="product-card" data-tipo="multiple" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LM01/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LM01"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Freud roja</div>
@@ -385,7 +391,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LM02.html" class="product-card" data-categoria="multiple" data-marca="freud">
+                <a href="SC/LM02.html" class="product-card" data-tipo="multiple" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LM02/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LM02"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Freud roja</div>
@@ -393,7 +399,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LM04.html" class="product-card" data-categoria="multiple" data-marca="freud">
+                <a href="SC/LM04.html" class="product-card" data-tipo="multiple" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LM04/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LM04"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Freud plateada</div>
@@ -401,7 +407,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LM05.html" class="product-card" data-categoria="multiple" data-marca="freud">
+                <a href="SC/LM05.html" class="product-card" data-tipo="multiple" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LM05/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LM05"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Freud roja</div>
@@ -409,7 +415,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LM06.html" class="product-card" data-categoria="multiple" data-marca="freud">
+                <a href="SC/LM06.html" class="product-card" data-tipo="multiple" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LM06/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LM06"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Freud roja</div>
@@ -417,7 +423,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LM63M.html" class="product-card" data-categoria="multiple" data-marca="freud">
+                <a href="SC/LM63M.html" class="product-card" data-tipo="multiple" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LM63M/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LM63M"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para múltiple Freud plateada</div>
@@ -426,7 +432,7 @@
                     </div>
                 </a>
 
-                <a href="SC/LSA.html" class="product-card" data-categoria="seccionadora" data-marca="freud">
+                <a href="SC/LSA.html" class="product-card" data-tipo="seccionadora" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/Sierra para seccionadora Franzoi/1.jpg" alt="LSA"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Seccionadoras</div>
@@ -435,7 +441,7 @@
                     </div>
                 </a>
 
-                <a href="SC/LI13MD.html" class="product-card" data-categoria="incisor" data-marca="freud">
+                <a href="SC/LI13MD.html" class="product-card" data-tipo="incisor" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LI13MDAA3/1 (1).jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LI13MD"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Incisores</div>
@@ -443,7 +449,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LI13MS.html" class="product-card" data-categoria="incisor" data-marca="freud">
+                <a href="SC/LI13MS.html" class="product-card" data-tipo="incisor" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LI13MSAA3/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LI13MS"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Incisores</div>
@@ -451,7 +457,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LI16M.html" class="product-card" data-categoria="incisor" data-marca="freud">
+                <a href="SC/LI16M.html" class="product-card" data-tipo="incisor" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LI16M AA3/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LI16M"></div>
                     <div class="product-info">
                         <div class="product-title">Incisor Cónico</div>
@@ -459,7 +465,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LI25M.html" class="product-card" data-categoria="incisor" data-marca="freud">
+                <a href="SC/LI25M.html" class="product-card" data-tipo="incisor" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/LI25M31BA3/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LI25M"></div>
                     <div class="product-info">
                         <div class="product-title">Incisor Regulable</div>
@@ -467,7 +473,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LT14MD.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/LT14MD.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="Trituradoras LT"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores (6 modelos)</div>
@@ -476,7 +482,7 @@
                     </div>
                 </a>
                 <!-- Modelos LT individuales: accesibles desde el selector de la pagina LT. Ocultos para no repetir. No borrar.
-<a href="SC/LT14MD.html" class="product-card" data-categoria="triturador" data-marca="freud">
+<a href="SC/LT14MD.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" alt="LT14MD"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>
@@ -484,7 +490,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LT14MS.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/LT14MS.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" alt="LT14MS"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>
@@ -492,7 +498,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LT16MD.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/LT16MD.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LT16MD"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>
@@ -500,7 +506,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LT16MS.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/LT16MS.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LT16MS"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>
@@ -508,7 +514,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LT18MD.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/LT18MD.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LT18MD"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>
@@ -516,7 +522,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/LT18MS.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/LT18MS.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="LT18MS"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>
@@ -525,7 +531,7 @@
                     </div>
                 </a>
                 -->
-                <a href="SC/TR15MD.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/TR15MD.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="TR15MD"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>
@@ -533,7 +539,7 @@
                         <div class="product-more-info" style="background-color: #a41e22; color: #ffffff; padding: 8px 12px; border-radius: 4px; text-align: center; font-weight: bold; margin-top: 10px; width: 100%; box-sizing: border-box;">Más información</div>
                     </div>
                 </a>
-                <a href="SC/TR15MS.html" class="product-card" data-categoria="triturador" data-marca="freud">
+                <a href="SC/TR15MS.html" class="product-card" data-tipo="triturador" data-marca="freud">
                     <div class="product-img"><img loading="lazy" src="../../imagenes/herramientas/Sierras/TR15MS/1.jpg" onerror="this.onerror=null; this.src='../../imagenes/marcas/Freud.jpeg'" alt="TR15MS"></div>
                     <div class="product-info">
                         <div class="product-title">Sierra para Trituradores</div>

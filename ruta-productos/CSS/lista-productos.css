@@ -626,16 +626,15 @@ select {
 }
 
 /* ==========================================================
-   FILTROS PLEGABLES EN CELULAR Y TABLET VERTICAL
-   Aun como chips, los filtros median ~460px de alto: en un telefono
-   el primer producto quedaba a 750-820px, abajo de la primera
-   pantalla. Hasta 768px quedan plegados detras del boton "Filtrar"
-   (lo arma filtros.js, que ademas muestra cuantos hay activos).
-   Solo con la clase .js en <html>: sin JavaScript no habria forma de
-   abrirlos, asi que se muestran abiertos como antes.
+   FILTROS SIEMPRE VISIBLES EN CELULAR Y TABLET VERTICAL
+   Antes los filtros se plegaban detras de un boton "Filtrar" hasta 768px
+   y habia que tocarlo para elegir la herramienta. A pedido, ahora se
+   muestran SIEMPRE como chips arriba de la grilla, para poder elegir sin
+   un toque extra. El boton "Filtrar" queda oculto (sigue en el HTML pero
+   sin efecto; filtros.js lo tolera si no existe).
    El buscador por codigo no esta en este panel y queda siempre visible.
    ========================================================== */
-.filtros-toggle { display: none; }
+.filtros-toggle { display: none !important; }
 
 @media (max-width: 768px) {
     .js .filters-sidebar {
@@ -648,35 +647,6 @@ select {
     .js .filters-sidebar > h2 { margin-bottom: 0; }
     .js .filters-sidebar > .filter-group { flex-basis: 100%; }
     .js .filters-sidebar > .filter-group:first-of-type { margin-top: 12px; }
-
-    .js .filtros-toggle {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        min-height: 44px;
-        padding: 0 16px;
-        border: 1px solid #ccc;
-        border-radius: 22px;
-        background: #fff;
-        color: #333;
-        font-size: 15px;
-        font-weight: 600;
-        font-family: inherit;
-        cursor: pointer;
-    }
-    .js .filtros-toggle::after {
-        content: "";
-        width: 7px;
-        height: 7px;
-        border-right: 2px solid currentColor;
-        border-bottom: 2px solid currentColor;
-        transform: translateY(-2px) rotate(45deg);
-        transition: transform 0.2s;
-    }
-    .js .filtros-toggle[aria-expanded="true"]::after { transform: translateY(2px) rotate(-135deg); }
-    .js .filtros-toggle.con-filtros { border-color: #a41e22; color: #a41e22; background: #fdf0f0; }
-
-    .js .filters-sidebar:not(.abierto) > .filter-group { display: none; }
 }
 
 /* ==========================================================
